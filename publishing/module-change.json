@@ -1,0 +1,492 @@
+{
+ "prior": "67fd13645a8e15c6afea3911671a3c3671edd7b53c434d3f4006d5f0dc090f93",
+ "size": 68075,
+ "first": "// node_modules/.pnpm/semver@7.8.5/node_modules/semver/internal/constants.js\nvar require_constants = __commonJS({\n  \"nod",
+ "after": "b611112c0a207ed481c4e26f8f957a37be1a2ff1571452421bf5d71ef16b4578",
+ "edits": [
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/constants.js\n",
+  [
+   1,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/constants.js\"(exports, module) {\n",
+  [
+   3,
+   7
+  ],
+  "    var WHITESPACE_CHARACTERS = [\n      \"\t\",\n      \"\\n\",\n      \"\\v\",\n      \"\\f\",\n      \"\\r\",\n      \" \",\n      \"\\xA0\",\n      \"\\u1680\",\n      \"\\u2000\",\n      \"\\u2001\",\n      \"\\u2002\",\n      \"\\u2003\",\n      \"\\u2004\",\n      \"\\u2005\",\n      \"\\u2006\",\n      \"\\u2007\",\n      \"\\u2008\",\n      \"\\u2009\",\n      \"\\u200A\",\n      \"\\u2028\",\n      \"\\u2029\",\n      \"\\u202F\",\n      \"\\u205F\",\n      \"\\u3000\",\n      \"\\uFEFF\"\n    ];\n",
+  [
+   10,
+   14
+  ],
+  "      WHITESPACE_CHARACTERS,\n",
+  [
+   24,
+   8
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/debug.js\n",
+  [
+   33,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/debug.js\"(exports, module) {\n",
+  [
+   35,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/re.js\n",
+  [
+   43,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/re.js\"(exports, module) {\n",
+  [
+   45,
+   85
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/parse-options.js\n",
+  [
+   131,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/parse-options.js\"(exports, module) {\n",
+  [
+   133,
+   16
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/identifiers.js\n",
+  [
+   150,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/identifiers.js\"(exports, module) {\n",
+  [
+   152,
+   22
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/classes/semver.js\n",
+  [
+   175,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/classes/semver.js\"(exports, module) {\n",
+  [
+   177,
+   289
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/parse.js\n",
+  [
+   467,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/parse.js\"(exports, module) {\n",
+  [
+   469,
+   19
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/valid.js\n",
+  [
+   489,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/valid.js\"(exports, module) {\n",
+  [
+   491,
+   10
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/clean.js\n",
+  [
+   502,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/clean.js\"(exports, module) {\n",
+  [
+   504,
+   10
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/inc.js\n",
+  [
+   515,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/inc.js\"(exports, module) {\n",
+  [
+   517,
+   21
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/diff.js\n",
+  [
+   539,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/diff.js\"(exports, module) {\n",
+  [
+   541,
+   41
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/major.js\n",
+  [
+   583,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/major.js\"(exports, module) {\n",
+  [
+   585,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/minor.js\n",
+  [
+   593,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/minor.js\"(exports, module) {\n",
+  [
+   595,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/patch.js\n",
+  [
+   603,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/patch.js\"(exports, module) {\n",
+  [
+   605,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/prerelease.js\n",
+  [
+   613,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/prerelease.js\"(exports, module) {\n",
+  [
+   615,
+   10
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/compare.js\n",
+  [
+   626,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/compare.js\"(exports, module) {\n",
+  [
+   628,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/rcompare.js\n",
+  [
+   636,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/rcompare.js\"(exports, module) {\n",
+  [
+   638,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/compare-loose.js\n",
+  [
+   646,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/compare-loose.js\"(exports, module) {\n",
+  [
+   648,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/compare-build.js\n",
+  [
+   656,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/compare-build.js\"(exports, module) {\n",
+  [
+   658,
+   11
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/sort.js\n",
+  [
+   670,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/sort.js\"(exports, module) {\n",
+  [
+   672,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/rsort.js\n",
+  [
+   680,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/rsort.js\"(exports, module) {\n",
+  [
+   682,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/gt.js\n",
+  [
+   690,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/gt.js\"(exports, module) {\n",
+  [
+   692,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/lt.js\n",
+  [
+   700,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/lt.js\"(exports, module) {\n",
+  [
+   702,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/eq.js\n",
+  [
+   710,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/eq.js\"(exports, module) {\n",
+  [
+   712,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/neq.js\n",
+  [
+   720,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/neq.js\"(exports, module) {\n",
+  [
+   722,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/gte.js\n",
+  [
+   730,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/gte.js\"(exports, module) {\n",
+  [
+   732,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/lte.js\n",
+  [
+   740,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/lte.js\"(exports, module) {\n",
+  [
+   742,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/cmp.js\n",
+  [
+   750,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/cmp.js\"(exports, module) {\n",
+  [
+   752,
+   47
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/coerce.js\n",
+  [
+   800,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/coerce.js\"(exports, module) {\n",
+  [
+   802,
+   43
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/truncate.js\n",
+  [
+   846,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/truncate.js\"(exports, module) {\n",
+  [
+   848,
+   38
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/lrucache.js\n",
+  [
+   887,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/lrucache.js\"(exports, module) {\n",
+  [
+   889,
+   35
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/trim-comparator-whitespace.js\nvar require_trim_comparator_whitespace = __commonJS({\n  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/internal/trim-comparator-whitespace.js\"(exports, module) {\n    \"use strict\";\n    var {\n      MAX_LENGTH,\n      MAX_SAFE_BUILD_LENGTH,\n      WHITESPACE_CHARACTERS\n    } = require_constants();\n    var whitespace = new Uint8Array(65536);\n    for (const char of WHITESPACE_CHARACTERS) {\n      whitespace[char.charCodeAt(0)] = 1;\n    }\n    var isWhitespace = (char) => char !== void 0 && whitespace[char.charCodeAt(0)] === 1;\n    var isVersionPrefix = (char) => char === \"v\" || char === \"=\" || isWhitespace(char);\n    var isDigit = (char) => char !== void 0 && char >= \"0\" && char <= \"9\";\n    var isLetter = (char) => char !== void 0 && (char >= \"a\" && char <= \"z\" || char >= \"A\" && char <= \"Z\");\n    var isIdentifierCharacter = (char) => isDigit(char) || isLetter(char) || char === \"-\";\n    var isVersionStart = (char) => isDigit(char) || char === \"x\" || char === \"X\" || char === \"*\";\n    var findDigitsEndIndex = (range2, start, limit, digitRuns) => {\n      if (!isDigit(range2[start])) {\n        return start;\n      }\n      if (start >= digitRuns.start && start < digitRuns.end) {\n        return Math.min(start + limit, digitRuns.end);\n      }\n      if (start >= digitRuns.previousStart && start < digitRuns.previousEnd) {\n        return Math.min(start + limit, digitRuns.previousEnd);\n      }\n      let end = start + 1;\n      while (isDigit(range2[end])) {\n        end++;\n      }\n      digitRuns.previousStart = digitRuns.start;\n      digitRuns.previousEnd = digitRuns.end;\n      digitRuns.start = start;\n      digitRuns.end = end;\n      return Math.min(start + limit, end);\n    };\n    var findVersionNumberEndIndex = (range2, start, loose, digitRuns) => {\n      if (!loose && range2[start] === \"0\") {\n        return start + 1;\n      }\n      return findDigitsEndIndex(range2, start, loose ? MAX_LENGTH : MAX_LENGTH + 1, digitRuns);\n    };\n    var findPrereleaseIdentifierEndIndex = (range2, start, loose, digitRuns) => {\n      const digitsEnd = findDigitsEndIndex(range2, start, MAX_LENGTH, digitRuns);\n      if (isLetter(range2[digitsEnd]) || range2[digitsEnd] === \"-\") {\n        let end = digitsEnd + 1;\n        const limit = end + MAX_SAFE_BUILD_LENGTH;\n        while (end < limit && isIdentifierCharacter(range2[end])) {\n          end++;\n        }\n        return end;\n      }\n      return findVersionNumberEndIndex(range2, start, loose, digitRuns);\n    };\n    var findPrereleaseEndIndex = (range2, start, loose, digitRuns) => {\n      const hyphen = range2[start] === \"-\";\n      if (!loose && !hyphen) {\n        return start;\n      }\n      const identifierStart = start + (hyphen ? 1 : 0);\n      let end = findPrereleaseIdentifierEndIndex(range2, identifierStart, loose, digitRuns);\n      if (end === identifierStart) {\n        if (!loose || !hyphen) {\n          return start;\n        }\n        end = findPrereleaseIdentifierEndIndex(range2, start, loose, digitRuns);\n      }\n      while (range2[end] === \".\") {\n        const next = findPrereleaseIdentifierEndIndex(range2, end + 1, loose, digitRuns);\n        if (next === end + 1) {\n          break;\n        }\n        end = next;\n      }\n      return end;\n    };\n    var findBuildIdentifierEndIndex = (range2, start) => {\n      let end = start;\n      while (end - start < MAX_SAFE_BUILD_LENGTH && isIdentifierCharacter(range2[end])) {\n        end++;\n      }\n      return end;\n    };\n    var findBuildEndIndex = (range2, start) => {\n      if (range2[start] !== \"+\") {\n        return start;\n      }\n      let end = findBuildIdentifierEndIndex(range2, start + 1);\n      if (end === start + 1) {\n        return start;\n      }\n      while (range2[end] === \".\") {\n        const next = findBuildIdentifierEndIndex(range2, end + 1);\n        if (next === end + 1) {\n          break;\n        }\n        end = next;\n      }\n      return end;\n    };\n    var findLooseFullVersionEndIndex = (range2, start, digitRuns) => {\n      let end = start;\n      for (let component = 0; component < 3; component++) {\n        const next = findVersionNumberEndIndex(range2, end, true, digitRuns);\n        if (next === end) {\n          return start;\n        }\n        end = next;\n        if (component < 2) {\n          if (range2[end] !== \".\") {\n            return start;\n          }\n          end++;\n        }\n      }\n      const prereleaseEnd = findPrereleaseEndIndex(range2, end, true, digitRuns);\n      return findBuildEndIndex(range2, prereleaseEnd);\n    };\n    var findPartialVersionComponentEndIndex = (range2, start, digitRuns) => {\n      if (isDigit(range2[start])) {\n        return findVersionNumberEndIndex(range2, start, false, digitRuns);\n      }\n      return isVersionStart(range2[start]) ? start + 1 : start;\n    };\n    var findPartialVersionEndIndex = (range2, start, digitRuns) => {\n      let end = findPartialVersionComponentEndIndex(range2, start, digitRuns);\n      for (let component = 0; component < 2; component++) {\n        if (range2[end] !== \".\") {\n          return end;\n        }\n        const next = findPartialVersionComponentEndIndex(range2, end + 1, digitRuns);\n        if (next === end + 1) {\n          return end;\n        }\n        end = next;\n      }\n      const prereleaseEnd = findPrereleaseEndIndex(range2, end, false, digitRuns);\n      return findBuildEndIndex(range2, prereleaseEnd);\n    };\n    var findVersionEndIndex = (range2, start, digitRuns) => {\n      const fullVersionEnd = findLooseFullVersionEndIndex(range2, start, digitRuns);\n      return fullVersionEnd !== start ? fullVersionEnd : findPartialVersionEndIndex(range2, start, digitRuns);\n    };\n    var findRemovableWhitespaceIndex = (range2, matchStart) => {\n      let position = matchStart;\n      if (isWhitespace(range2[position])) {\n        position++;\n      }\n      if (range2[position] === \"<\" || range2[position] === \">\") {\n        position++;\n      }\n      if (range2[position] === \"=\") {\n        position++;\n      }\n      return isWhitespace(range2[position]) ? position : -1;\n    };\n    var trimComparatorWhitespace = (range2) => {\n      let result = \"\";\n      let copyFrom = 0;\n      let cursor = 0;\n      const digitRuns = { start: -1, end: -1, previousStart: -1, previousEnd: -1 };\n      while (cursor < range2.length) {\n        const matchStart = cursor;\n        if (range2[cursor] === \"<\" || range2[cursor] === \">\") {\n          cursor++;\n        } else if (!isVersionPrefix(range2[cursor]) && !isVersionStart(range2[cursor])) {\n          cursor++;\n          continue;\n        }\n        while (cursor < range2.length && isVersionPrefix(range2[cursor])) {\n          cursor++;\n        }\n        if (!isVersionStart(range2[cursor])) {\n          continue;\n        }\n        const whitespacePosition = findRemovableWhitespaceIndex(range2, matchStart);\n        if (whitespacePosition !== -1) {\n          result += range2.slice(copyFrom, whitespacePosition);\n          copyFrom = whitespacePosition + 1;\n        }\n        cursor = findVersionEndIndex(range2, cursor, digitRuns);\n      }\n      return result + range2.slice(copyFrom);\n    };\n    module.exports = trimComparatorWhitespace;\n  }\n});\n\n// node_modules/.pnpm/semver@7.8.6/node_modules/semver/classes/range.js\n",
+  [
+   925,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/classes/range.js\"(exports, module) {\n",
+  [
+   927,
+   78
+  ],
+  "        range2 = trimComparatorWhitespace(range2);\n",
+  [
+   1006,
+   69
+  ],
+  "    var trimComparatorWhitespace = require_trim_comparator_whitespace();\n",
+  [
+   1075,
+   4
+  ],
+  [
+   1080,
+   229
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/classes/comparator.js\n",
+  [
+   1310,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/classes/comparator.js\"(exports, module) {\n",
+  [
+   1312,
+   110
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/satisfies.js\n",
+  [
+   1423,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/functions/satisfies.js\"(exports, module) {\n",
+  [
+   1425,
+   14
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/to-comparators.js\n",
+  [
+   1440,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/to-comparators.js\"(exports, module) {\n",
+  [
+   1442,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/max-satisfying.js\n",
+  [
+   1450,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/max-satisfying.js\"(exports, module) {\n",
+  [
+   1452,
+   26
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/min-satisfying.js\n",
+  [
+   1479,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/min-satisfying.js\"(exports, module) {\n",
+  [
+   1481,
+   26
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/min-version.js\n",
+  [
+   1508,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/min-version.js\"(exports, module) {\n",
+  [
+   1510,
+   56
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/valid.js\n",
+  [
+   1567,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/valid.js\"(exports, module) {\n",
+  [
+   1569,
+   13
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/outside.js\n",
+  [
+   1583,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/outside.js\"(exports, module) {\n",
+  [
+   1585,
+   66
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/gtr.js\n",
+  [
+   1652,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/gtr.js\"(exports, module) {\n",
+  [
+   1654,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/ltr.js\n",
+  [
+   1662,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/ltr.js\"(exports, module) {\n",
+  [
+   1664,
+   7
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/intersects.js\n",
+  [
+   1672,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/intersects.js\"(exports, module) {\n",
+  [
+   1674,
+   11
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/simplify.js\n",
+  [
+   1686,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/simplify.js\"(exports, module) {\n",
+  [
+   1688,
+   47
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/subset.js\n",
+  [
+   1736,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/ranges/subset.js\"(exports, module) {\n",
+  [
+   1738,
+   159
+  ],
+  "// node_modules/.pnpm/semver@7.8.6/node_modules/semver/index.js\n",
+  [
+   1898,
+   1
+  ],
+  "  \"node_modules/.pnpm/semver@7.8.6/node_modules/semver/index.js\"(exports, module) {\n",
+  [
+   1900,
+   93
+  ]
+ ]
+}

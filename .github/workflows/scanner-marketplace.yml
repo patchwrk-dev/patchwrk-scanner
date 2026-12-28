@@ -1,0 +1,47 @@
+name: Scanner 0.2.13 marketplace
+on: workflow_dispatch
+permissions: {}
+concurrency:
+  group: scanner-marketplace-0213
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: >-
+      github.repository == 'patchwrk-dev/patchwrk-scanner' &&
+      github.repository_id == '1423784506' && github.repository_owner_id == '344114208' &&
+      github.ref == 'refs/heads/main' && github.ref_protected &&
+      github.actor_id == '292203411' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -I publishing/gate.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    environment: scanner-marketplace
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.18.1'
+          package-manager-cache: false
+      - working-directory: publishing/marketplace
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund --fetch-retries=0
+          npm audit --fetch-retries=0
+      - run: python3 -E -s publishing/store.py marketplace
