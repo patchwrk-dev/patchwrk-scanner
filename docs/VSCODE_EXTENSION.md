@@ -13,9 +13,9 @@ as **PatchWRK: API Compatibility Scanner**, published by **PatchWRK**
 
 | Platform | Marketplace target | Public version |
 | --- | --- | --- |
-| Linux x64 | `linux-x64` | 0.2.6 |
-| macOS Intel x64 | `darwin-x64` | 0.2.6 |
-| macOS Apple Silicon | `darwin-arm64` | 0.2.5 |
+| Linux x64 | `linux-x64` | 0.2.13 |
+| macOS Intel x64 | `darwin-x64` | 0.2.13 |
+| macOS Apple Silicon | `darwin-arm64` | 0.2.13 |
 
 Requires VS Code **1.137.0+** with embedded **Node.js major 24**. A separate
 system Node installation does not replace the extension-host runtime requirement.
@@ -25,13 +25,13 @@ ARM64 manual VSIX; use the Cursor release linked in the repository README,
 not this VS Code package.
 Remote, virtual and web workspaces are unsupported.
 
-Linux x64 and macOS Intel passed native automated installed-editor acceptance
+Previous Linux x64 and macOS Intel releases passed native automated installed-editor acceptance
 on Ubuntu 24.04.5 x64 and macOS 15.7.9 x64 respectively, with VS Code 1.143.1
 and embedded Node 24.21.0. This covers activation, synthetic scans, reports,
 consented local history, restart persistence, comparison and security checks;
 it does not establish compatibility with every OS/editor version. Separate human
 graphical/native-folder-picker review was not performed for these two platforms.
-macOS Apple Silicon retains the previously founder-verified v0.2.5 release.
+The earlier macOS Apple Silicon review covered v0.2.5. These historical results do not qualify the changed packages.
 
 
 ## What you can do
@@ -140,7 +140,7 @@ This extension does not add automatic API monitoring, proactive alerts, advanced
 Impact Intelligence, AI repairs, automatic migrations, automated verification, developer-approved repair pull requests, hosted history, authentication or billing.
 
 [Bundled Scanner source](https://github.com/patchwrk-dev/patchwrk-scanner) ·
-[Scanner CLI — GitHub Releases](https://github.com/patchwrk-dev/patchwrk-scanner/releases/tag/v0.1.0) ·
+[Scanner CLI — GitHub Releases](https://github.com/patchwrk-dev/patchwrk-scanner/releases/tag/v0.1.1) ·
 [Issues](https://github.com/patchwrk-dev/patchwrk-scanner/issues) ·
 [Questions](https://github.com/patchwrk-dev/patchwrk-scanner/discussions)
 
@@ -159,5 +159,5 @@ Report sanitized bugs through [GitHub Issues](https://github.com/patchwrk-dev/pa
 
 MIT © 2026 Jovan Simon. See the [MIT license](https://github.com/patchwrk-dev/patchwrk-scanner/blob/main/LICENSE), included third-party notices
 and bundled library licenses. The bundled Scanner includes the reviewed reporting refinements described in the
-included CHANGELOG.md; the separately published CLI v0.1.0 archive remains a distinct
+included CHANGELOG.md; the separately published CLI v0.1.1 archive remains a distinct
 distribution. Extension and CLI version numbers are independent.

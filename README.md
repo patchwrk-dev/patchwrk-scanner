@@ -15,11 +15,11 @@ configured CI events.
 
 | Use it in | Install and first result | Supported scope |
 | --- | --- | --- |
-| VS Code | [Marketplace](https://marketplace.visualstudio.com/items?itemName=PatchWRK.patchwrk-scanner-local) → PatchWRK sidebar → Run Scan → Reports Only. [Guide](docs/VSCODE_EXTENSION.md). | Linux x64 / macOS Intel 0.2.6; macOS ARM64 0.2.5. VS Code 1.137.0+ and embedded Node 24. |
-| Cursor | [Manual VSIX release and checksum](https://github.com/patchwrk-dev/patchwrk-scanner/releases/tag/cursor-v0.2.7). Read the attached installation guide, verify SHA-256, then Extensions: Install from VSIX… → Run Scan → Reports Only. | macOS Apple Silicon ARM64 0.2.7 only; qualified on Cursor 3.27.22 / API 1.128.0 / embedded Node 24.19.0. Manual updates. |
-| GitHub Action | [Installation guide](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/action-v0.1.0/GITHUB_ACTION_USAGE.md) and [manual/main-push workflow](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/action-v0.1.0/manual-push.yml.example). Review and commit the example in your own repository, then inspect the job summary. | GitHub.com public repos; standard ubuntu-24.04 Linux x64 / Node24. Qualified main push, default-main manual dispatch and PR opened cases only. |
+| VS Code | [Marketplace](https://marketplace.visualstudio.com/items?itemName=PatchWRK.patchwrk-scanner-local) → PatchWRK sidebar → Run Scan → Reports Only. [Guide](docs/VSCODE_EXTENSION.md). | Linux x64, macOS Intel and macOS ARM64, version 0.2.13. VS Code 1.137.0+ and embedded Node 24. |
+| Cursor | [Manual VSIX release and checksum](https://github.com/patchwrk-dev/patchwrk-scanner/releases/tag/cursor-v0.2.13). Read the attached installation guide, verify SHA-256, then Extensions: Install from VSIX… → Run Scan → Reports Only. | macOS Apple Silicon ARM64 0.2.13 prerelease only. Requires API 1.128.0 or newer and embedded Node 24. Manual updates. |
+| GitHub Action | [Installation guide](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/action-v0.1.1/GITHUB_ACTION_USAGE.md) and [manual/main-push workflow](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/action-v0.1.1/manual-push.yml.example). Review and commit the example in your own repository, then inspect the job summary. | GitHub.com public repos; standard ubuntu-24.04 Linux x64 / Node24. Main push, default-main manual dispatch and PR opened events only. |
 
-Action pin: `patchwrk-dev/patchwrk-scanner/action@542affc4913b5c3ee55b506470f36dc0304b17fb`.
+Pin the Action to the full immutable commit in the security release’s installation guide. Check that it matches the signed-off release before enabling the workflow.
 Keep the example's pinned checkout, read-only permissions, disabled persisted
 credentials and timeout. Read fork restrictions before using the separate PR example.
 A successful step or empty report does not prove compatibility.
@@ -70,9 +70,9 @@ It uses the normal release channel with no Marketplace Preview designation.
 
 | Platform | Marketplace target | Public version |
 | --- | --- | --- |
-| Linux x64 | `linux-x64` | 0.2.6 |
-| macOS Intel x64 | `darwin-x64` | 0.2.6 |
-| macOS Apple Silicon | `darwin-arm64` | 0.2.5 |
+| Linux x64 | `linux-x64` | 0.2.13 |
+| macOS Intel x64 | `darwin-x64` | 0.2.13 |
+| macOS Apple Silicon | `darwin-arm64` | 0.2.13 |
 
 Requires VS Code **1.137.0+** with embedded **Node.js major 24**. A separate
 system Node installation does not replace the extension-host runtime requirement.
@@ -82,13 +82,13 @@ ARM64 manual VSIX; use the Cursor release linked in the repository README,
 not this VS Code package.
 Remote, virtual and web workspaces are unsupported.
 
-Linux x64 and macOS Intel passed native automated installed-editor acceptance
+Previous Linux x64 and macOS Intel releases passed native automated installed-editor acceptance
 on Ubuntu 24.04.5 x64 and macOS 15.7.9 x64 respectively, with VS Code 1.143.1
 and embedded Node 24.21.0. This covers activation, synthetic scans, reports,
 consented local history, restart persistence, comparison and security checks;
 it does not establish compatibility with every OS/editor version. Separate human
 graphical/native-folder-picker review was not performed for these two platforms.
-macOS Apple Silicon retains the previously founder-verified v0.2.5 release.
+The earlier macOS Apple Silicon review covered v0.2.5. These historical results do not qualify the changed packages.
 
 Choose Install on the Marketplace page, open an authorized stable local project,
 then click the PatchWRK icon → **Run Scan** → **Reports Only** for a first report.
@@ -111,9 +111,9 @@ runtime libraries, not Node itself. Select version 24 from the [official Node.js
 The CLI has macOS/Ubuntu test coverage; Windows security is **unverified**. Commands
 below use a macOS/Linux POSIX shell with `curl` and `tar`.
 
-[Download Scanner v0.1.0](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.0/patchwrk-scanner-0.1.0.tgz) ·
-[Download checksum](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.0/patchwrk-scanner-0.1.0.tgz.sha256) ·
-[CLI v0.1.0 prerelease notes](https://github.com/patchwrk-dev/patchwrk-scanner/releases/tag/v0.1.0)
+[Download Scanner v0.1.1](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.1/patchwrk-scanner-0.1.1.tgz) ·
+[Download checksum](https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.1/patchwrk-scanner-0.1.1.tgz.sha256) ·
+[CLI v0.1.1 prerelease notes](https://github.com/patchwrk-dev/patchwrk-scanner/releases/tag/v0.1.1)
 
 Use the named `.tgz` release asset, **not** GitHub's automatic “Source code” archives.
 No cloning, npm install, pnpm or TypeScript compilation is required. This is a
@@ -124,17 +124,17 @@ In a new directory, download both assets (or save them using the links above):
 ```sh
 mkdir patchwrk-scanner-beta && cd patchwrk-scanner-beta
 node --version  # must show v24.x
-curl -fLO https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.0/patchwrk-scanner-0.1.0.tgz
-curl -fLO https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.0/patchwrk-scanner-0.1.0.tgz.sha256
+curl -fLO https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.1/patchwrk-scanner-0.1.1.tgz
+curl -fLO https://github.com/patchwrk-dev/patchwrk-scanner/releases/download/v0.1.1/patchwrk-scanner-0.1.1.tgz.sha256
 ```
 
 Verify before extracting. On macOS:
 
 ```sh
-shasum -a 256 -c patchwrk-scanner-0.1.0.tgz.sha256
+shasum -a 256 -c patchwrk-scanner-0.1.1.tgz.sha256
 ```
 
-On Linux, use `sha256sum -c patchwrk-scanner-0.1.0.tgz.sha256` instead.
+On Linux, use `sha256sum -c patchwrk-scanner-0.1.1.tgz.sha256` instead.
 Expected archive SHA-256:
 
 ```text
@@ -147,7 +147,7 @@ evidence. Extract only into a new destination; do not overwrite an installation:
 
 ```sh
 mkdir scanner
-tar -xzf patchwrk-scanner-0.1.0.tgz -C scanner
+tar -xzf patchwrk-scanner-0.1.1.tgz -C scanner
 node scanner/package/dist/index.js --help
 ```
 
