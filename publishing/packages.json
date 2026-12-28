@@ -1,0 +1,30 @@
+{
+  "vscode-linux-x64": {
+    "url": "https://PatchWRK.gallery.vsassets.io/_apis/public/gallery/publisher/PatchWRK/extension/patchwrk-scanner-local/0.2.6/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage?targetPlatform=linux-x64",
+    "baseline": "vs-linux-x64.vsix",
+    "before": "114752c2aafeaeba080cd6e129f2e28edeb631a07938ec744999f2be4d786fa6",
+    "filename": "patchwrk-scanner-0.2.13-vscode-linux-x64.vsix",
+    "after": "808b5ec45e31a42f80af6f09c3ae2c01cb663aad2c62a89affd68d73bf9971ce"
+  },
+  "vscode-darwin-x64": {
+    "url": "https://PatchWRK.gallery.vsassets.io/_apis/public/gallery/publisher/PatchWRK/extension/patchwrk-scanner-local/0.2.6/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage?targetPlatform=darwin-x64",
+    "baseline": "vs-darwin-x64.vsix",
+    "before": "3a649de5fc322aefc90e160ea0e1f594d933a38919b1e5d8834be810f9bccb58",
+    "filename": "patchwrk-scanner-0.2.13-vscode-darwin-x64.vsix",
+    "after": "3e0f360221acf6fa5157d1589371e4da86570a86bdc40f8974ee7943e3eb30f6"
+  },
+  "vscode-darwin-arm64": {
+    "url": "https://PatchWRK.gallery.vsassets.io/_apis/public/gallery/publisher/PatchWRK/extension/patchwrk-scanner-local/0.2.8/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage?targetPlatform=darwin-arm64",
+    "baseline": "vs-decoded.vsix",
+    "before": "c0e894f2dd915d67ff6e467b6f77324f89fd04011dddc0ba6fca555ea80bc77f",
+    "filename": "patchwrk-scanner-0.2.13-vscode-darwin-arm64.vsix",
+    "after": "ccd0aefe7e83216e023655d4295c3b1ed1bdde6d8054089a8b8d880c62b0d074"
+  },
+  "cursor-darwin-arm64": {
+    "url": "https://open-vsx.org/api/PatchWRK/patchwrk-scanner-local/darwin-arm64/0.2.11/file/PatchWRK.patchwrk-scanner-local-0.2.11@darwin-arm64.vsix",
+    "baseline": "ovsx.vsix",
+    "before": "d90308f411569fff59db266c348af7c45435e3d67d065edb052d30fc8a9bcd24",
+    "filename": "patchwrk-scanner-0.2.13-openvsx-cursor-darwin-arm64.vsix",
+    "after": "535cc1d3a32f60b7b154baaf67594ff30f0d5011d9f96a4680eb30c623c789c0"
+  }
+}
